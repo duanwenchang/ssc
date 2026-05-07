@@ -1,0 +1,34 @@
+sample_id,title,source,tissue,dx,batch
+GSM2495594,SSc -SD5_10A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495595,SSc -SD5_11A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495596,SSc -SD5_16A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495597,SSc -SD6_4A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495598,SSc -SD6_5A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495599,SSc -SD7_1A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495600,SSc -SD7_4A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495601,SSc -SD8_2A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495602,SSc -SD8_4A,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495603,Normal -HC_1,"skin, normal",skin,healthy,5
+GSM2495604,Normal -HC_2,"skin, normal",skin,healthy,5
+GSM2495605,SSc -SD9_3,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495606,Normal -HC_3,"skin, normal",skin,healthy,5
+GSM2495607,Normal -HC-4,"skin, normal",skin,healthy,5
+GSM2495608,Normal -N15_4,"skin, normal",skin,healthy,4
+GSM2495609,SSc -SD10_5,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495610,Normal -HC_5,"skin, normal",skin,healthy,5
+GSM2495611,Normal -N15_6,"skin, normal",skin,healthy,4
+GSM2495612,SSc -SD10_7,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495613,Normal -HC_6,"skin, normal",skin,healthy,5
+GSM2495614,Normal -N15_8,"skin, normal",skin,healthy,4
+GSM2495615,SSc -SD10_9,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495616,Normal -HC_7,"skin, normal",skin,healthy,5
+GSM2495617,SSc -SD10_15,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495618,Normal -HC_8,"skin, normal",skin,healthy,5
+GSM2495619,SSc -SD10_22,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495620,SSc -SD10_24,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495621,SSc -SD11_1,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495622,SSc -SD11_2,"skin, SSc",skin,diffuse cutaneous systemic sclerosis,2
+GSM2495623,Normal -N10_4,"skin, normal",skin,healthy,2
+GSM2495624,Normal -N10_7,"skin, normal",skin,healthy,2
+GSM2495625,Normal -N10_9,"skin, normal",skin,healthy,2
+GSM2495626,Normal -N10_11,"skin, normal",skin,healthy,2

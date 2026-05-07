@@ -1,0 +1,5 @@
+Variant,Attention,Pathway Obj.,Genes,SVM Acc,SVM AUC,RF Acc,RF AUC,Pathways
+Vanilla NSGA-II,No,No,1078,0.9777,0.9638,0.9220,0.9574,7/10
+NSGA-II + Attention,Yes,No,121,0.9889,0.9532,0.9052,0.9361,1/10
+NSGA-II + Pathway,No,Yes,1121,0.9805,0.9689,0.9192,0.9470,10/10
+Full AG-MOEFS,Yes,Yes,67,0.9889,0.9548,0.9248,0.9605,9/10

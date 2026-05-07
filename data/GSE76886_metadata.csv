@@ -1,0 +1,360 @@
+sample_id,title,source,sample type,disease state,tissue,subject,treatment
+GSM1104220,MH_Norm_01_LA,MH_Norm_01_LA,Normal Control,normal,skin biopsy,MH_Norm_01,
+GSM1104221,MH_Norm_01_LF,MH_Norm_01_LF,Normal Control,normal,skin biopsy,MH_Norm_01,
+GSM1104222,MH_Norm_02_LA,MH_Norm_02_LA,Normal Control,normal,skin biopsy,MH_Norm_02,
+GSM1104223,MH_Norm_02_RF,MH_Norm_02_RF,Normal Control,normal,skin biopsy,MH_Norm_02,
+GSM1104224,MH_Norm_03_RA,MH_Norm_03_RA,Normal Control,normal,skin biopsy,MH_Norm_03,
+GSM1104225,MH_Norm_03_RF,MH_Norm_03_RF,Normal Control,normal,skin biopsy,MH_Norm_03,
+GSM1104226,MH_Norm_04_RA,MH_Norm_04_RA,Normal Control,normal,skin biopsy,MH_Norm_04,
+GSM1104227,MH_Norm_04_RF,MH_Norm_04_RF,Normal Control,normal,skin biopsy,MH_Norm_04,
+GSM1104228,MH_Norm_05_LA,MH_Norm_05_LA,Normal Control,normal,skin biopsy,MH_Norm_05,
+GSM1104229,MH_Norm_05_LF,MH_Norm_05_LF,Normal Control,normal,skin biopsy,MH_Norm_05,
+GSM1104230,MH_Norm_06_LA,MH_Norm_06_LA,Normal Control,normal,skin biopsy,MH_Norm_06,
+GSM1104231,MH_Norm_06_LF,MH_Norm_06_LF,Normal Control,normal,skin biopsy,MH_Norm_06,
+GSM1104232,MH_Norm_07_LA,MH_Norm_07_LA,Normal Control,normal,skin biopsy,MH_Norm_07,
+GSM1104233,MH_Norm_07_LF,MH_Norm_07_LF,Normal Control,normal,skin biopsy,MH_Norm_07,
+GSM1104234,MH_Norm_08_LA,MH_Norm_08_LA,Normal Control,normal,skin biopsy,MH_Norm_08,
+GSM1104235,MH_Norm_08_LF,MH_Norm_08_LF,Normal Control,normal,skin biopsy,MH_Norm_08,
+GSM1104236,MH_Norm_09_RA,MH_Norm_09_RA,Normal Control,normal,skin biopsy,MH_Norm_09,
+GSM1104237,MH_Norm_09_RF,MH_Norm_09_RF,Normal Control,normal,skin biopsy,MH_Norm_09,
+GSM1104238,MH_Norm_1004,MH_Norm_1004,Normal Control,normal,skin biopsy,MH_Norm_1004,
+GSM1104239,MH_S1001,MH_S1001,Normal Control,normal,skin biopsy,MH_S1001,
+GSM1104240,SScMH_02_base_LA,SScMH_02_base_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScMH_02,
+GSM1104241,SScMH_02_base_LF,SScMH_02_base_LF,Registry Patient,Systemic Sclerosis,skin biopsy,SScMH_02,
+GSM1104242,SScMH_03_06mo_LA,SScMH_03_06mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_03,mycophenolate mofetil
+GSM1104243,SScMH_03_06mo_LF,SScMH_03_06mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_03,mycophenolate mofetil
+GSM1104244,SScMH_03_12mo_LA,SScMH_03_12mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_03,mycophenolate mofetil
+GSM1104245,SScMH_03_12mo_LF,SScMH_03_12mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_03,mycophenolate mofetil
+GSM1104246,SScMH_03_base_LA,SScMH_03_base_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_03,mycophenolate mofetil
+GSM1104247,SScMH_03_base_LF,SScMH_03_base_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_03,mycophenolate mofetil
+GSM1104248,SScMH_04_06mo_LA,SScMH_04_06mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_04,mycophenolate mofetil
+GSM1104249,SScMH_04_06mo_LF,SScMH_04_06mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_04,mycophenolate mofetil
+GSM1104250,SScMH_04_12mo_LA,SScMH_04_12mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_04,mycophenolate mofetil
+GSM1104251,SScMH_04_12mo_LF,SScMH_04_12mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_04,mycophenolate mofetil
+GSM1104252,SScMH_04_base_LA,SScMH_04_base_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_04,mycophenolate mofetil
+GSM1104253,SScMH_04_base_LF,SScMH_04_base_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_04,mycophenolate mofetil
+GSM1104254,SScMH_05_06mo_RA,SScMH_05_06mo_RA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_05,mycophenolate mofetil
+GSM1104255,SScMH_05_06mo_RF,SScMH_05_06mo_RF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_05,mycophenolate mofetil
+GSM1104256,SScMH_05_base_RA,SScMH_05_base_RA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_05,mycophenolate mofetil
+GSM1104257,SScMH_05_base_RF,SScMH_05_base_RF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_05,mycophenolate mofetil
+GSM1104258,SScMH_06_06mo_RA,SScMH_06_06mo_RA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_06,mycophenolate mofetil
+GSM1104259,SScMH_06_06mo_RF,SScMH_06_06mo_RF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_06,mycophenolate mofetil
+GSM1104260,SScMH_06_12mo_RA,SScMH_06_12mo_RA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_06,mycophenolate mofetil
+GSM1104261,SScMH_06_12mo_RF,SScMH_06_12mo_RF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_06,mycophenolate mofetil
+GSM1104262,SScMH_06_base_RA,SScMH_06_base_RA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_06,mycophenolate mofetil
+GSM1104263,SScMH_06_base_RF,SScMH_06_base_RF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_06,mycophenolate mofetil
+GSM1104264,SScMH_07_06mo_LA,SScMH_07_06mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_07,mycophenolate mofetil
+GSM1104265,SScMH_07_06mo_LF,SScMH_07_06mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_07,mycophenolate mofetil
+GSM1104266,SScMH_07_12mo_LA,SScMH_07_12mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_07,mycophenolate mofetil
+GSM1104267,SScMH_07_12mo_LF,SScMH_07_12mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_07,mycophenolate mofetil
+GSM1104268,SScMH_07_base_LA,SScMH_07_base_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_07,mycophenolate mofetil
+GSM1104269,SScMH_07_base_LF,SScMH_07_base_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_07,mycophenolate mofetil
+GSM1104270,SScMH_08_06mo_LA,SScMH_08_06mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_08,mycophenolate mofetil
+GSM1104271,SScMH_08_06mo_LF,SScMH_08_06mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_08,mycophenolate mofetil
+GSM1104272,SScMH_08_base_LA,SScMH_08_base_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_08,mycophenolate mofetil
+GSM1104273,SScMH_08_base_LF,SScMH_08_base_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_08,mycophenolate mofetil
+GSM1104274,SScMH_10_06mo_LA,SScMH_10_06mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_10,mycophenolate mofetil
+GSM1104275,SScMH_10_06mo_LF,SScMH_10_06mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_10,mycophenolate mofetil
+GSM1104276,SScMH_10_12mo_LA,SScMH_10_12mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_10,mycophenolate mofetil
+GSM1104277,SScMH_10_12mo_LF,SScMH_10_12mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_10,mycophenolate mofetil
+GSM1104278,SScMH_10_base_LA,SScMH_10_base_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_10,mycophenolate mofetil
+GSM1104279,SScMH_10_base_LF,SScMH_10_base_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_10,mycophenolate mofetil
+GSM1104280,SScMH_12_6mo_LA,SScMH_12_6mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_12,mycophenolate mofetil
+GSM1104281,SScMH_12_6mo_RF,SScMH_12_6mo_RF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_12,mycophenolate mofetil
+GSM1104282,SScMH_12_base_LA,SScMH_12_base_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_12,mycophenolate mofetil
+GSM1104283,SScMH_12_base_RF,SScMH_12_base_RF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_12,mycophenolate mofetil
+GSM1104284,SScMH_14_6mo_LA,SScMH_14_6mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_14,mycophenolate mofetil
+GSM1104285,SScMH_14_6mo_LF,SScMH_14_6mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_14,mycophenolate mofetil
+GSM1104286,SScMH_14_base_LA,SScMH_14_base_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_14,mycophenolate mofetil
+GSM1104287,SScMH_14_base_LF,SScMH_14_base_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_14,mycophenolate mofetil
+GSM1104288,SScMH_16_06mo_LF,SScMH_16_06mo_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_16,mycophenolate mofetil
+GSM1104289,SScMH_16_6mo_LA,SScMH_16_6mo_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_16,mycophenolate mofetil
+GSM1104290,SScMH_16_base_LA,SScMH_16_base_LA,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_16,mycophenolate mofetil
+GSM1104291,SScMH_16_base_LF,SScMH_16_base_LF,SSc MMF patient,Systemic Sclerosis,skin biopsy,SScMH_16,mycophenolate mofetil
+GSM1104292,SScReg_1002_base_LA,SScReg_1002_base_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1002,
+GSM1104293,SScReg_1004_base_LA,SScReg_1004_base_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1004,
+GSM1104294,SScReg_1066_LA,SScReg_1066_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1066,
+GSM1104295,SScReg_1067_LA,SScReg_1067_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1067,
+GSM1104296,SScReg_1080_LA,SScReg_1080_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1080,
+GSM1104297,SScReg_1096_LA,SScReg_1096_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1096,
+GSM1104298,SScReg_1103_base_LA,SScReg_1103_base_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1103,
+GSM1104299,SScReg_1156_base_LA,SScReg_1156_base_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1156,
+GSM1104300,SScReg_1213_LA,SScReg_1213_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1213,
+GSM1104301,SScReg_1213_LF,SScReg_1213_LF,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1213,
+GSM1104302,SScReg_1269_LA,SScReg_1269_LA,Registry Patient,Systemic Sclerosis,skin biopsy,SScReg_1269,
+GSM1370943,MH_Norm_10_LA,MH_Norm_10_LA,,,normal human forearm skin biopsy,,
+GSM1370944,MH_Norm_10_LF,MH_Norm_10_LF,,,normal human back skin biopsy,,
+GSM1370945,SScMH_03_24mo_LA,SScMH_03_24mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370946,SScMH_03_24mo_LF,SScMH_03_24mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370947,SScMH_04_24mo_LA,SScMH_04_24mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370948,SScMH_04_24mo_LF,SScMH_04_24mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370949,SScMH_06_24mo_RA,SScMH_06_24mo_RA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370950,SScMH_06_24mo_RF,SScMH_06_24mo_RF,,,systemic sclerosis human back skin biopsy,,
+GSM1370951,SScMH_07_24mo_LA,SScMH_07_24mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370952,SScMH_07_24mo_LF,SScMH_07_24mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370953,SScMH_08_12mo_LA,SScMH_08_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370954,SScMH_08_12mo_LF,SScMH_08_12mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370955,SScMH_08_24mo_LA,SScMH_08_24mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370956,SScMH_08_24mo_LF,SScMH_08_24mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370957,SScMH_10_24mo_LA,SScMH_10_24mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370958,SScMH_10_24mo_LF,SScMH_10_24mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370959,SScMH_12_12mo_LA,SScMH_12_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370960,SScMH_12_12mo_RF,SScMH_12_12mo_RF,,,systemic sclerosis human back skin biopsy,,
+GSM1370961,SScMH_14_12mo_LA,SScMH_14_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370962,SScMH_14_12mo_LF,SScMH_14_12mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370963,SScMH_15_12mo_LA,SScMH_15_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370964,SScMH_15_12mo_LF,SScMH_15_12mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370965,SScMH_15_6mo_LA,SScMH_15_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370966,SScMH_15_6mo_LF,SScMH_15_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370967,SScMH_15_base_LA,SScMH_15_base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370968,SScMH_15_base_LF,SScMH_15_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370969,SScMH_16_12mo_LA,SScMH_16_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370970,SScMH_16_12mo_LF,SScMH_16_12mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370971,SScMH_17_12mo_LA,SScMH_17_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370972,SScMH_17_6mo_LA,SScMH_17_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370973,SScMH_17_Base_LA,SScMH_17_Base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370974,SScMH_17_Base_LF,SScMH_17_Base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370975,SScMH_19_12mo_LA,SScMH_19_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370976,SScMH_19_12mo_LF,SScMH_19_12mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370977,SScMH_19_6mo_LA,SScMH_19_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370978,SScMH_19_6mo_LF,SScMH_19_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370979,SScMH_19_base_LA,SScMH_19_base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370980,SScMH_19_base_LF,SScMH_19_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370981,SScMH_20_6mo_LA,SScMH_20_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370982,SScMH_20_6mo_LF,SScMH_20_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370983,SScMH_20_base_LA,SScMH_20_base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370984,SScMH_20_base_LF,SScMH_20_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370985,SScMH_21_12mo_LA,SScMH_21_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370986,SScMH_21_12mo_LF,SScMH_21_12mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370987,SScMH_21_6mo_LA,SScMH_21_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370988,SScMH_21_6mo_LF,SScMH_21_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370989,SScMH_21_base_LA,SScMH_21_base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370990,SScMH_21_base_LF,SScMH_21_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370991,SScMH_23_12mo_LA,SScMH_23_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370992,SScMH_23_12mo_LF,SScMH_23_12mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370993,SScMH_23_6mo_LA,SScMH_23_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370994,SScMH_23_6mo_LF,SScMH_23_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370995,SScMH_23_Base_LA,SScMH_23_Base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370996,SScMH_23_Base_LF,SScMH_23_Base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370997,SScMH_25_12mo_LA,SScMH_25_12mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1370998,SScMH_25_12mo_LF,SScMH_25_12mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1370999,SScMH_25_6mo_LA,SScMH_25_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371000,SScMH_25_6mo_LF,SScMH_25_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371001,SScMH_25_base_LA,SScMH_25_base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371002,SScMH_25_base_LF,SScMH_25_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371003,SScMH_26_6mo_LA,SScMH_26_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371004,SScMH_26_6mo_LF,SScMH_26_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371005,SScMH_26_base_LA,SScMH_26_base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371006,SScMH_26_base_LF,SScMH_26_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371007,SScMH_27_6mo_LA,SScMH_27_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371008,SScMH_27_6mo_LF,SScMH_27_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371009,SScMH_27_base_LF,SScMH_27_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371010,SScMH_27_base_LF_replicate,SScMH_27_base_LF_replicate,,,systemic sclerosis human back skin biopsy,,
+GSM1371011,SScMH_28_6mo_LA,SScMH_28_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371012,SScMH_28_6mo_LF,SScMH_28_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371013,SScMH_28_base_LA,SScMH_28_base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371014,SScMH_28_base_LF,SScMH_28_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371015,SScMH_30_6mo_LA,SScMH_30_6mo_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371016,SScMH_30_6mo_LF,SScMH_30_6mo_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371017,SScMH_30_base_LA,SScMH_30_base_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371018,SScMH_30_base_LF,SScMH_30_base_LF,,,systemic sclerosis human back skin biopsy,,
+GSM1371019,SScMH_32_6mo_RA,SScMH_32_6mo_RA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371020,SScMH_32_6mo_RF,SScMH_32_6mo_RF,,,systemic sclerosis human back skin biopsy,,
+GSM1371021,SScMH_32_base_RA,SScMH_32_base_RA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371022,SScMH_32_base_RF,SScMH_32_base_RF,,,systemic sclerosis human back skin biopsy,,
+GSM1371023,SScReg_1207_LA,SScReg_1207_LA,,,systemic sclerosis human forearm skin biopsy,,
+GSM1371024,SScReg_1207_LF,SScReg_1207_LF,,,systemic sclerosis human back skin biopsy,,
+GSM2039774,MH_Norm_11_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_11,NA
+GSM2039775,MH_Norm_11_LF,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_11,NA
+GSM2039776,MH_Norm_12_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_12,NA
+GSM2039777,MH_Norm_12_LF,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_12,NA
+GSM2039778,MH_Norm_13_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_13,NA
+GSM2039779,MH_Norm_13_LF,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_13,NA
+GSM2039780,MH_Norm_14_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_14,NA
+GSM2039781,MH_Norm_14_LF,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_14,NA
+GSM2039782,MH_Norm_15_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_15,NA
+GSM2039783,MH_Norm_15_LF,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_15,NA
+GSM2039784,MH_Norm_16_RA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_16,NA
+GSM2039785,MH_Norm_16_RF,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_16,NA
+GSM2039786,MH_Norm_17_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_17,NA
+GSM2039787,MH_Norm_17_LF,Sample: Human Tissue Biopsy,,normal control,skin biopsy,MH_Norm_17,NA
+GSM2039788,RegNorm_1022_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,RegNorm_1022,NA
+GSM2039789,RegNorm_1024_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,RegNorm_1024,NA
+GSM2039790,RegNorm_1026_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,RegNorm_1026,NA
+GSM2039791,RegNorm_1027_LA,Sample: Human Tissue Biopsy,,normal control,skin biopsy,RegNorm_1027,NA
+GSM2039792,SScMH_01_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,Rituximab
+GSM2039793,SScMH_01_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,Rituximab
+GSM2039794,SScMH_01_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,Rituximab
+GSM2039795,SScMH_01_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,Rituximab
+GSM2039796,SScMH_01_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,Rituximab
+GSM2039797,SScMH_01_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,Rituximab
+GSM2039798,SScMH_01_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,NA
+GSM2039799,SScMH_01_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,NA
+GSM2039800,SScMH_01_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,"ASCT, MMF"
+GSM2039801,SScMH_01_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_01,"ASCT, MMF"
+GSM2039802,SScMH_03_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_03,NR
+GSM2039803,SScMH_03_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_03,NR
+GSM2039804,SScMH_06_36mo_RA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_06,NA
+GSM2039805,SScMH_06_36mo_RF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_06,NA
+GSM2039806,SScMH_07_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_07,NA
+GSM2039807,SScMH_07_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_07,MA
+GSM2039808,SScMH_08_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_08,NA
+GSM2039809,SScMH_08_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_08,NA
+GSM2039810,SScMH_10_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_10,MMF
+GSM2039811,SScMH_10_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_10,MMF
+GSM2039812,SScMH_12_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_12,MMF
+GSM2039813,SScMH_12_24mo_RF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_12,MMF
+GSM2039814,SScMH_12_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_12,MMF
+GSM2039815,SScMH_12_36mo_RF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_12,MMF
+GSM2039816,SScMH_13_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_13,NA
+GSM2039817,SScMH_13_Base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_13,NA
+GSM2039818,SScMH_14_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_14,"Cytoxan, Plaquenil"
+GSM2039819,SScMH_14_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_14,"Cytoxan, Plaquenil"
+GSM2039820,SScMH_14_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_14,"MMF, Cytoxan, Plaquenil"
+GSM2039821,SScMH_14_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_14,"MMF, Cytoxan, Plaquenil"
+GSM2039822,SScMH_16_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_16,MMF
+GSM2039823,SScMH_16_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_16,MMF
+GSM2039824,SScMH_16_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_16,MMF
+GSM2039825,SScMH_16_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_16,MMF
+GSM2039826,SScMH_17_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_17,MMF
+GSM2039827,SScMH_17_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_17,MMF
+GSM2039828,SScMH_18_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_18,NA
+GSM2039829,SScMH_18_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_18,NA
+GSM2039830,SScMH_18_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_18,NA
+GSM2039831,SScMH_18_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_18,NA
+GSM2039832,SScMH_19_24mo_LA,Sample: Human Tissue Biopsy,,morphea patient,skin biopsy,SScMH_19,"MMF, Plaquenil"
+GSM2039833,SScMH_19_24mo_LF,Sample: Human Tissue Biopsy,,morphea patient,skin biopsy,SScMH_19,"MMF, Plaquenil"
+GSM2039834,SScMH_19_36mo_LA,Sample: Human Tissue Biopsy,,morphea patient,skin biopsy,SScMH_19,MMF
+GSM2039835,SScMH_19_36mo_LF,Sample: Human Tissue Biopsy,,morphea patient,skin biopsy,SScMH_19,MMF
+GSM2039836,SScMH_21_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_21,MMF
+GSM2039837,SScMH_21_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_21,MMF
+GSM2039838,SScMH_21_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_21,NA
+GSM2039839,SScMH_21_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_21,NA
+GSM2039840,SScMH_23_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_23,MMF
+GSM2039841,SScMH_23_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_23,MMF
+GSM2039842,SScMH_25_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_25,MMF
+GSM2039843,SScMH_25_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_25,MMF
+GSM2039844,SScMH_25_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_25,MMF
+GSM2039845,SScMH_25_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_25,MMF
+GSM2039846,SScMH_26_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_26,MTX
+GSM2039847,SScMH_26_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_26,MTX
+GSM2039848,SScMH_26_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_26,MTX
+GSM2039849,SScMH_26_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_26,MTX
+GSM2039850,SScMH_26_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_26,MTX
+GSM2039851,SScMH_27_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_27,Cytoxan
+GSM2039852,SScMH_27_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_27,Cytoxan
+GSM2039853,SScMH_27_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_27,NA
+GSM2039854,SScMH_27_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_27,NA
+GSM2039855,SScMH_28_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_28,MMF
+GSM2039856,SScMH_28_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_28,MMF
+GSM2039857,SScMH_28_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_28,MMF
+GSM2039858,SScMH_28_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_28,MMF
+GSM2039859,SScMH_28_36mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_28,MMF
+GSM2039860,SScMH_28_36mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_28,MMF
+GSM2039861,SScMH_29_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_29,MTX
+GSM2039862,SScMH_29_Base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_29,MTX
+GSM2039863,SScMH_30_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_30,MMF
+GSM2039864,SScMH_30_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_30,MMF
+GSM2039865,SScMH_30_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_30,MMF
+GSM2039866,SScMH_30_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_30,MMF
+GSM2039867,SScMH_31_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_31,NA
+GSM2039868,SScMH_31_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_31,NA
+GSM2039869,SScMH_32_12mo_RA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_32,MMF
+GSM2039870,SScMH_32_12mo_RF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_32,MMF
+GSM2039871,SScMH_32_24mo_RA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_32,MMF
+GSM2039872,SScMH_32_24mo_RF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_32,MMF
+GSM2039873,SScMH_33_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_33,MMF
+GSM2039874,SScMH_33_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_33,MMF
+GSM2039875,SScMH_33_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_33,MMF
+GSM2039876,SScMH_33_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_33,MMF
+GSM2039877,SScMH_33_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_33,NA
+GSM2039878,SScMH_33_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_33,NA
+GSM2039879,SScMH_33_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_33,NA
+GSM2039880,SScMH_33_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_33,NA
+GSM2039881,SScMH_34_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_34,Plaquenil
+GSM2039882,SScMH_34_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_34,Plaquenil
+GSM2039883,SScMH_34_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_34,Plaquenil
+GSM2039884,SScMH_34_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_34,Plaquenil
+GSM2039885,SScMH_35_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_35,"MMF, MTX"
+GSM2039886,SScMH_35_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_35,"MMF, MTX"
+GSM2039887,SScMH_35_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_35,"MMF, MTX"
+GSM2039888,SScMH_35_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_35,"MMF, MTX"
+GSM2039889,SScMH_35_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_35,MTX
+GSM2039890,SScMH_35_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_35,MTX
+GSM2039891,SScMH_36_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_36,MMF
+GSM2039892,SScMH_36_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_36,MMF
+GSM2039893,SScMH_36_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_36,NA
+GSM2039894,SScMH_36_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_36,NA
+GSM2039895,SScMH_37_24mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_37,MMF
+GSM2039896,SScMH_37_24mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_37,MMF
+GSM2039897,SScMH_37_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_37,NA
+GSM2039898,SScMH_37_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_37,NA
+GSM2039899,SScMH_38_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_38,NA
+GSM2039900,SScMH_38_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_38,NA
+GSM2039901,SScMH_39_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_39,NA
+GSM2039902,SScMH_39_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_39,NA
+GSM2039903,SScMH_40_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_40,NR
+GSM2039904,SScMH_40_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_40,NR
+GSM2039905,SScMH_40_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_40,"MTX, Plaquenil"
+GSM2039906,SScMH_40_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_40,"MTX, Plaquenil"
+GSM2039907,SScMH_41_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_41,MMF
+GSM2039908,SScMH_41_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_41,MMF
+GSM2039909,SScMH_41_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_41,NA
+GSM2039910,SScMH_41_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_41,NA
+GSM2039911,SScMH_42_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_42,MMF
+GSM2039912,SScMH_42_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_42,MMF
+GSM2039913,SScMH_42_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_42,MMF
+GSM2039914,SScMH_42_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_42,MMF
+GSM2039915,SScMH_42_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_42,MTX
+GSM2039916,SScMH_42_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_42,MTX
+GSM2039917,SScMH_43_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_43,NA
+GSM2039918,SScMH_43_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_43,NA
+GSM2039919,SScMH_44_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_44,MMF
+GSM2039920,SScMH_44_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_44,MMF
+GSM2039921,SScMH_44_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_44,MMF
+GSM2039922,SScMH_44_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_44,MMF
+GSM2039924,SScMH_44_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_44,NA
+GSM2039925,SScMH_44_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_44,NA
+GSM2039927,SScMH_45_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_45,"MMF, Plaquenil"
+GSM2039928,SScMH_45_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_45,"MMF, Plaquenil"
+GSM2039929,SScMH_45_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_45,MMF
+GSM2039930,SScMH_45_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_45,MMF
+GSM2039931,SScMH_45_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_45,NA
+GSM2039932,SScMH_45_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_45,NA
+GSM2039933,SScMH_47_06mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_47,MMF
+GSM2039934,SScMH_47_06mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_47,MMF
+GSM2039935,SScMH_47_12mo_LA_p50-3,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_47,MMF
+GSM2039936,SScMH_47_12mo_LF_p50-3,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_47,MMF
+GSM2039937,SScMH_47_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_47,NA
+GSM2039938,SScMH_47_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_47,NA
+GSM2039940,SScMH_50_base_RA_p50-6,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_50,NA
+GSM2039942,SScMH_50_base_RF_p50-6,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_50,NA
+GSM2039944,SScMH_52_base_LA_p50-7,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_52,NA
+GSM2039946,SScMH_52_base_LF_p50-7,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_52,NA
+GSM2039947,SScMH_55_base_LA_p50-9,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_55,NA
+GSM2039948,SScMH_55_base_LF_p50-9,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScMH_55,NA
+GSM2039949,SScReg_1011_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1011,NA
+GSM2039950,SScReg_1011_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1011,NA
+GSM2039951,SScReg_1073_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1073,Cytoxan
+GSM2039952,SScReg_1073_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1073,Cytoxan
+GSM2039953,SScReg_1075_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1075,NA
+GSM2039954,SScReg_1075_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1075,NA
+GSM2039955,SScReg_1271_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1271,MMF
+GSM2039956,SScReg_1303_base_RA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1303,NA
+GSM2039957,SScReg_1303_base_RF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1303,NA
+GSM2039958,SScReg_1402_12mo_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1402,MMF
+GSM2039959,SScReg_1402_12mo_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1402,MMF
+GSM2039960,SScReg_1402_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1402,MMF
+GSM2039961,SScReg_1402_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1402,MMF
+GSM2039962,SScReg_1547_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1547,NA
+GSM2039963,SScReg_1547_base_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1547,NA
+GSM2039964,SScReg_1582_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1582,MMF
+GSM2039965,SScReg_1606_06mo_LA_p50-2,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1606,MMF
+GSM2039966,SScReg_1606_base_LA_p50-2,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1606,MMF
+GSM2039967,SScReg_1610_base_LA_p50-8,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1610,"MMF, MTX"
+GSM2039968,SScReg_1669_base_LA_p50-5,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1669,MMF
+GSM2039969,SScReg_1696_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1696,NR
+GSM2039970,SScReg_1697_base_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1697,NA
+GSM2039971,SScReg_1702_LA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1702,NA
+GSM2039972,SScReg_1702_LF,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1702,NA
+GSM2039973,SScReg_1717_base_RA,Sample: Human Tissue Biopsy,,SSc patient,skin biopsy,SScReg_1717,NA
